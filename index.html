@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PixelReplay • Sprite studio</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head>
+<body><header><b>▟</b><h1>PixelReplay</h1><button id="demo">Load sample</button><button id="save">↓ Save PNG</button></header>
+<main><section><nav><button id="undo" title="Ctrl + Z">↶ Undo</button><button id="redo" title="Ctrl + Y">↷ Redo</button><button id="grid" aria-pressed="true">Grid</button><button id="clear">Clear</button></nav>
+<div id="board" tabindex="0" aria-label="Pixel editor. Arrow keys move and space paints."></div>
+<footer><span id="pos">— , —</span><span id="status" role="status"></span></footer></section>
+<aside><article><h2>Tools</h2><div id="tools"><button aria-pressed="true">✎ Pencil</button><button>◇ Eraser</button><button>◩ Fill</button><button>⌖ Pick</button></div>
+<h2>Palette</h2><div id="palette"></div><label>Custom ink <output id="hex"></output><input type="color" id="color"></label></article>
+<article><h2>Time-lapse</h2><div class="line"><span id="progress"></span><select id="speed" aria-label="Replay speed"><option>0.5×</option><option selected>1×</option><option>2×</option><option>4×</option></select></div><progress max="1" value="0"></progress><button id="play">▶ Replay</button><button id="stop" hidden>Stop</button></article>
+<article><label>Canvas size<select id="size"><option value="16">16 × 16</option><option value="32" selected>32 × 32</option><option value="64">64 × 64</option></select></label></article></aside></main></body></html>
